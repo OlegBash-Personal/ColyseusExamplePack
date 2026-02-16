@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0832fb85b984b23449a06eaefd9ca3d2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _localController: {fileID: 4140128672402930442, guid: 843c242b4baca2600b2ebc32cea0105b, type: 3}
+  - _remoteController: {fileID: 320063462148448020, guid: 8c53a56db8df0459b86be7fbb8219eb0, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
